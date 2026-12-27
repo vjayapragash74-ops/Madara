@@ -1,0 +1,147 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #090711;
+  color: #f5f3ff;
+  font-family: "Inter", sans-serif;
+}
+
+button {
+  cursor: pointer;
+  color: inherit;
+  border: none;
+  background: transparent;
+}
+
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.topbar {
+  height: 70px;
+  padding: 0 30px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #292438;
+  background: #100d1b;
+}
+
+.topbar h2 {
+  font-size: 23px;
+  font-weight: 800;
+  letter-spacing: 3px;
+  color: #b99aff;
+}
+
+.topbar button {
+  padding: 10px;
+  border-radius: 10px;
+}
+
+.topbar button:hover {
+  background: #29213d;
+}
+
+.chat {
+  flex: 1;
+  width: 100%;
+  max-width: 850px;
+  margin: 0 auto;
+  padding: 30px 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 45px;
+}
+
+.welcome {
+  text-align: center;
+}
+
+.welcome h1 {
+  font-size: clamp(30px, 5vw, 48px);
+  margin-bottom: 15px;
+  background: linear-gradient(90deg, #c4a5ff, #8c6bff);
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+.welcome p {
+  color: #a9a2b9;
+  font-size: 15px;
+}
+
+.chat-input {
+  width: 100%;
+  padding: 18px;
+  display: flex;
+  align-items: flex-end;
+  gap: 12px;
+  border: 1px solid #49366b;
+  border-radius: 20px;
+  background: #151121;
+  box-shadow: 0 0 30px #7c3aed12;
+}
+
+.chat-input:focus-within {
+  border-color: #a78bfa;
+  box-shadow: 0 0 25px #8b5cf633;
+}
+
+.chat-input textarea {
+  flex: 1;
+  min-height: 65px;
+  max-height: 180px;
+  resize: vertical;
+  outline: none;
+  border: none;
+  background: transparent;
+  color: white;
+  font: inherit;
+  font-size: 15px;
+}
+
+.chat-input textarea::placeholder {
+  color: #827990;
+}
+
+.chat-input button {
+  width: 43px;
+  height: 43px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  border-radius: 12px;
+  background: #8b5cf6;
+  color: white;
+}
+
+.chat-input button:hover {
+  background: #a78bfa;
+}
+
+@media (max-width: 600px) {
+  .topbar {
+    height: 60px;
+    padding: 0 16px;
+  }
+
+  .chat {
+    padding: 20px 14px;
+    gap: 35px;
+  }
+
+  .chat-input {
+    padding: 13px;
+  }
+}
